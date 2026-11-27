@@ -1,0 +1,7 @@
+Cabecalho cabecalho = new Cabecalho(
+        "UNIFAN - Centro Universitário Alfredo Nasser",
+        "Rhuan Pabllo Oliveira",
+        "Brenno Pimenta da Costa",
+        "Quiz sobre Dungeon Meshi"
+);
+       S Cabecalho.exibirCabecalho();
